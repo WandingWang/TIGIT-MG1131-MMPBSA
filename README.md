@@ -17,14 +17,6 @@ Per-replica MM/PBSA binding-energy outputs (gmx_MMPBSA v1.6.3) supporting the ma
 - Single-trajectory MM/PBSA with the linearized Poisson–Boltzmann solver, ionic strength 0.15 M; ΔG_bind = G_complex − (G_receptor + G_ligand).
 - The per-candidate ΔG reported in the manuscript is the arithmetic mean over the ten replicas; the reported standard deviation is the replica-to-replica standard deviation.
 
-## Wild-type references (same protocol, ten replicas each)
-
-| Backbone | ΔG (kcal/mol) |
-|---|---|
-| bb1 | −71.9 ± 10.9 |
-| bb2 | −74.3 ± 5.6 |
-| bb3 | −77.8 ± 9.7 |
-
 ## Citation
 
 Please cite the manuscript (and the deposited DOI once assigned) if you use this dataset.
